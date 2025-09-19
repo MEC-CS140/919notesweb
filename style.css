@@ -1,1 +1,37 @@
+body{
+    background-color: aliceblue;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 
+div{
+    max-width: 800px;
+    width: 100%;
+    text-align: center;
+}
+
+.align-list{
+    width: fit-content;
+    margin: 0 auto;
+}
+
+p{
+    font-style: italic; 
+    font-weight: bold;
+}
+
+.purple{
+    color: blueviolet;
+}
+
+/* a {
+    text-decoration: none;
+} */
+
+#title{
+    text-decoration: underline;
+    text-transform: capitalize;
+}
